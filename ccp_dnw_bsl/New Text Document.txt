@@ -1,0 +1,24 @@
+# Customer Requirement (Meeting Points)
+
+* Compressor should be controlled through PLC only.
+* Start/Stop command should go from PLC to compressor.
+* All compressor feedback should come to PLC.
+* Soft starter Ready, Healthy, Running and Fault status should be available in PLC.
+* Soft starter Online/Bypass status should also be monitored.
+* Generate alarm if Soft Starter is Not Ready.
+* Cooling tower equipment status should be available in PLC.
+* Pump house equipment status should be available in PLC.
+* Motorized valve status should be available in PLC.
+* Pressure, Flow and all field interlocks should be monitored.
+* Healthiness of all field devices should be available.
+* Total 6 pumps to be operated in Manual and Auto mode.
+* In Auto mode, if pressure drops, standby pump should start automatically.
+* LT PCC incomer ON/OFF status should be available in PLC.
+* PCC feeder status should be monitored.
+* ON/OFF command for PCC breakers should be available from PLC/HMI.
+* MCC incomers and bus coupler status should be monitored.
+* MCC feeder ON/OFF command and feedback should be available.
+* Pump feeders are provided with Soft Starter and parallel DOL arrangement.
+* Collect all analog signals (Pressure, Temperature, Flow, Level, etc.).
+* Collect all digital field device signals.
+* Final programming will be based on the approved I/O list and Control Philosophy.
