@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<DownloadTask xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ProjectInfo ProjectId="3570025a-f3a5-402d-9e01-4e56884f8d24" ESProjectName="ghfj_V21" ESDeviceName="HMI_RT_2" RtProjectFolderName="ghfj_V21.PC-System_2[SIMATIC PC station - WinCC Unified PC RT]" RtProjectName="ghfj_V21.PC-System_2[SIMATIC PC station - WinCC Unified PC RT]" DeviceType="SIMATIC PC station - WinCC Unified PC RT" DeviceVersion="21.0.0.0" CreationTime="11/13/2026 17:50:32" FirmwareFileName="" RuntimeFileName="" PRCV="7.0.0.0" RTCV="0.0.0.0" RTReleaseNo="21.0.0.0" ImageReleaseNo="0.0.0.0" />
+  <FullDownload>SysDiag_DiagnosticsIndicator.svghmi</FullDownload>
+  <FullDownload type="ADMINDATA">UMCData.json</FullDownload>
+  <FullDownload>{894AD6A7-6155-424B-AA9D-7E77FD174D24}.zip</FullDownload>
+  <FullDownload>{9BA2ACF0-39B3-465B-8E10-28301ED605C5}.zip</FullDownload>
+  <FullDownload>config\config.level</FullDownload>
+  <FullDownload>fonts\SISAN03.ttf</FullDownload>
+  <FullDownload>fonts\SISAN03.woff2</FullDownload>
+  <FullDownload>general\cds.rdf</FullDownload>
+  <FullDownload>general\ChromIdentification.rdf</FullDownload>
+  <FullDownload>general\config_AlertClass.rdf</FullDownload>
+  <FullDownload>general\config_AlertHandler.rdf</FullDownload>
+  <FullDownload>general\config_DistributionInfo.rdf</FullDownload>
+  <FullDownload>general\config_DpValue.rdf</FullDownload>
+  <FullDownload>general\config_HmiRuntime.rdf</FullDownload>
+  <FullDownload>general\config_InitialValue.rdf</FullDownload>
+  <FullDownload>general\config_LicenseCounter.rdf</FullDownload>
+  <FullDownload>general\config_PeripheralAddress.rdf</FullDownload>
+  <FullDownload>general\config_Smoothing.rdf</FullDownload>
+  <FullDownload>general\dpIdentification.rdf</FullDownload>
+  <FullDownload>general\fontLocatorList.rdf</FullDownload>
+  <FullDownload>general\main.rdf</FullDownload>
+  <FullDownload>general\style_125.rdf</FullDownload>
+  <FullDownload>general\style_225.rdf</FullDownload>
+  <FullDownload>general\style_329.rdf</FullDownload>
+  <FullDownload>general\textLibrary_13_1033.rdf</FullDownload>
+  <FullDownload>general\textLibrary_70_1033.rdf</FullDownload>
+  <FullDownload>general\textListLibrary.rdf</FullDownload>
+  <FullDownload>general\TypeContainer.rdf</FullDownload>
+  <FullDownload>graphics\imageLibrary_1033.rdf</FullDownload>
+  <FullDownload>graphics\imageLibrary_127.rdf</FullDownload>
+  <FullDownload>screens\screen_101.rdf</FullDownload>
+  <FullDownload>screens\screen_68.rdf</FullDownload>
+  <FullDownload>screens\screen_74.rdf</FullDownload>
+  <FullDownload>screens\screen_81.rdf</FullDownload>
+  <FullDownload>screens\screen_89.rdf</FullDownload>
+  <FullDownload>screens\screen_92.rdf</FullDownload>
+  <FullDownload>screens\screen_95.rdf</FullDownload>
+  <FullDownload>screens\screen_98.rdf</FullDownload>
+  <FullDownload>screenwindowlayouts\screenWindowLayout_330.rdf</FullDownload>
+  <FullDownload>system\ES2RTID.rdf</FullDownload>
+  <FullDownload>system\ProjectCharacteristics.rdf</FullDownload>
+</DownloadTask>

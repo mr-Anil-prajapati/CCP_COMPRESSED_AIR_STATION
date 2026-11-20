@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<DownloadTask xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ProjectInfo ProjectId="8bd693ac-e224-4590-a52c-94487695fd07" ESProjectName="ghfj_V21" ESDeviceName="HMI_RT_1" RtProjectFolderName="ghfj_V21.PC-System_1[SIMATIC PC station - WinCC Unified PC RT]" RtProjectName="ghfj_V21.PC-System_1[SIMATIC PC station - WinCC Unified PC RT]" DeviceType="SIMATIC PC station - WinCC Unified PC RT" DeviceVersion="21.0.0.0" CreationTime="11/04/2026 08:52:33" FirmwareFileName="" RuntimeFileName="" PRCV="7.0.0.0" RTCV="0.0.0.0" RTReleaseNo="21.0.0.0" ImageReleaseNo="0.0.0.0" />
+  <FullDownload>SysDiag_DiagnosticsIndicator.svghmi</FullDownload>
+  <FullDownload type="ADMINDATA">UMCData.json</FullDownload>
+  <FullDownload>{894AD6A7-6155-424B-AA9D-7E77FD174D24}.zip</FullDownload>
+  <FullDownload>{9BA2ACF0-39B3-465B-8E10-28301ED605C5}.zip</FullDownload>
+  <FullDownload>config\config.level</FullDownload>
+  <FullDownload>fonts\SISAN03.ttf</FullDownload>
+  <FullDownload>fonts\SISAN03.woff2</FullDownload>
+  <FullDownload>general\cds.rdf</FullDownload>
+  <FullDownload>general\ChromIdentification.rdf</FullDownload>
+  <FullDownload>general\config_AlertClass.rdf</FullDownload>
+  <FullDownload>general\config_AlertHandler.rdf</FullDownload>
+  <FullDownload>general\config_DistributionInfo.rdf</FullDownload>
+  <FullDownload>general\config_DpValue.rdf</FullDownload>
+  <FullDownload>general\config_HmiRuntime.rdf</FullDownload>
+  <FullDownload>general\config_InitialValue.rdf</FullDownload>
+  <FullDownload>general\config_LicenseCounter.rdf</FullDownload>
+  <FullDownload>general\config_PeripheralAddress.rdf</FullDownload>
+  <FullDownload>general\config_SecureConnAttributes.rdf</FullDownload>
+  <FullDownload>general\config_Smoothing.rdf</FullDownload>
+  <FullDownload>general\dpIdentification.rdf</FullDownload>
+  <FullDownload>general\fontLocatorList.rdf</FullDownload>
+  <FullDownload>general\main.rdf</FullDownload>
+  <FullDownload>general\ProcessDiagnosticsDnnData.rdf</FullDownload>
+  <FullDownload>general\style_199.rdf</FullDownload>
+  <FullDownload>general\style_303.rdf</FullDownload>
+  <FullDownload>general\style_99.rdf</FullDownload>
+  <FullDownload>general\SystemDiagnosticsDnnData.rdf</FullDownload>
+  <FullDownload>general\textLibrary_4_1033.rdf</FullDownload>
+  <FullDownload>general\textLibrary_56_1033.rdf</FullDownload>
+  <FullDownload>general\textListLibrary.rdf</FullDownload>
+  <FullDownload>general\TypeContainer.rdf</FullDownload>
+  <FullDownload>graphics\imageLibrary_1033.rdf</FullDownload>
+  <FullDownload>graphics\imageLibrary_127.rdf</FullDownload>
+  <FullDownload>screens\screen_425.rdf</FullDownload>
+  <FullDownload>screens\screen_432.rdf</FullDownload>
+  <FullDownload>screens\screen_52.rdf</FullDownload>
+  <FullDownload>screens\screen_54.rdf</FullDownload>
+  <FullDownload>screens\screen_55.rdf</FullDownload>
+  <FullDownload>screens\screen_60.rdf</FullDownload>
+  <FullDownload>screens\screen_63.rdf</FullDownload>
+  <FullDownload>screens\screen_73.rdf</FullDownload>
+  <FullDownload>screenwindowlayouts\screenWindowLayout_304.rdf</FullDownload>
+  <FullDownload>system\ES2RTID.rdf</FullDownload>
+  <FullDownload>system\ProjectCharacteristics.rdf</FullDownload>
+</DownloadTask>

@@ -1,0 +1,88 @@
+{
+  "version": "2",
+  "users": [
+    {
+      "name": "eng01",
+      "password": {
+        "hash": "KDJURn/pumNfEG3WGMIC64rPPWWbr3LJOf+mgFbLvs8/A1wDkSammigxJlhAtmvFBkjHPQKbdXmREtr/ReltTQ==",
+        "salt": "xxI7DKNWxH40NdcyLaAMVfSK4f/mXeFKSFQmsfTfUhI=",
+        "algorithm": "PBKDF2-HMAC-SHA1",
+        "encoding": "utf16le",
+        "iteration": 10000
+      },
+      "fullname": "eng01",
+      "comment": "",
+      "alertbeforepasswordexpirationdays": 0,
+      "passwordexpirationdays": 0,
+      "autologoff": 0
+    }
+  ],
+  "groups": [
+    {
+      "name": "HMI Administrator",
+      "roles": [
+        "HMI Administrator"
+      ],
+      "users": [
+        "eng01"
+      ]
+    },
+    {
+      "name": "HMI Operator",
+      "users": [
+        "eng01"
+      ]
+    },
+    {
+      "name": "HMI Monitor",
+      "users": [
+        "eng01"
+      ]
+    },
+    {
+      "name": "HMI Monitor Client",
+      "users": [
+        "eng01"
+      ]
+    },
+    {
+      "name": "HMI Online Configuration Engineer",
+      "users": [
+        "eng01"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "name": "HMI Administrator",
+      "rights": [
+        "UM_ADMIN",
+        "UM_IMPORT",
+        "UM_EXPORT",
+        "UM_VIEW",
+        "UM_RESETPWD"
+      ]
+    }
+  ],
+  "globalAccountPolicies": {
+    "enableLockAfterNumberOfAttempts": 0,
+    "enablePasswordHistoryByDays": 0,
+    "enablePasswordHistoryByNumber": 1,
+    "enablePasswordCheck": 1,
+    "maxLoginErrors": 0,
+    "numberOfPasswordBeforeReuse": 1,
+    "passwordAging": 0,
+    "passwordMaxLength": 120,
+    "passwordMinAlphaChar": 0,
+    "passwordMinLength": 8,
+    "passwordMinLowerChar": 0,
+    "passwordMinUpperChar": 0,
+    "passwordMinNumericChar": 0,
+    "passwordMinOtherChar": 0
+  },
+  "umcConfig": {
+    "local": {
+      "domainName": "UM_Domain"
+    }
+  }
+}

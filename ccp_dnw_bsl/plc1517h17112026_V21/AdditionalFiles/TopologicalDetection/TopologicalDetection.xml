@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<OnlineDevices>
+  <OnlineDevice id="0" name="plcxb1.profinetxainterfacexagbitxb3ab9d" ipAddress="192.168.2.1" macAddress="30-B8-51-BB-D5-07">
+    <Mlfb>6ES7 517-4HQ10-0AB0</Mlfb>
+    <Type>0x002A010E</Type>
+    <TypeName>S7-1500</TypeName>
+    <OnlineModule moduleNumber="0">
+      <OnlinePorts />
+    </OnlineModule>
+  </OnlineDevice>
+</OnlineDevices>
